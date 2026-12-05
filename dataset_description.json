@@ -1,0 +1,31 @@
+{
+  "Name": "Virtual T-maze paradigm including resting EEG: Example dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Rodrigues, Johannes",
+    "Hewig, Johannes"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "The protocol was approved with the file reference GZEK-2017-18 by the local ethics committee of the department of psychology of the Julius-Maximilians-University of W&uuml;rzburg (Ethikkommission des Institutes f&uuml;r Psychologie der Humanwissenschaftlichen Fakult&auml;t der Julius-Maximilians-Universit&auml;t W&uuml;rzburg). All subjects gave written informed consent in accordance with the Declaration of Helsinki before they participated in the experiment. (upstream_repo_description)"
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/record/4697025"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/record/4697025",
+      "DOI": "10.5281/zenodo.4697026"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

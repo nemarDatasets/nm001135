@@ -1,0 +1,34 @@
+# Virtual T-maze paradigm including resting EEG: Example dataset
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Virtual T-maze paradigm including resting EEG: Example dataset. This deposit contains 34 participant(s); 34 EEG recording(s); task(s): vp02, vp03, vp04, vp05, vp06, vp07, vp08, vp09, vp10, vp11, vp12, vp13, vp14, vp15, vp16, vp17, vp18, vp19, vp20, vp21, vp22, vp23, vp25, vp26, vp27, vp28, vp29, vp30, vp31, vp32, vp33, vp34, vp35, vp37. Source record: https://zenodo.org/record/4697025.
+BIDS-formatted EEG dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+
+
+## Citation and contact
+
+Rodrigues, Johannes, Hewig, Johannes. "Virtual T-maze paradigm including resting EEG: Example dataset". https://zenodo.org/record/4697025. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source & Attribution
+
+- **Source URL:** https://zenodo.org/record/4697025
+- **Source DOI:** 10.5281/zenodo.4697026
+- **License:** CC-BY-4.0
+
+## Ethics Approval
+
+> The protocol was approved with the file reference GZEK-2017-18 by the local ethics committee of the department of psychology of the Julius-Maximilians-University of W&uuml;rzburg (Ethikkommission des Institutes f&uuml;r Psychologie der Humanwissenschaftlichen Fakult&auml;t der Julius-Maximilians-Universit&auml;t W&uuml;rzburg). All subjects gave written informed consent in accordance with the Declaration of Helsinki before they participated in the experiment. (upstream_repo_description)
+
+## Conversion
+
+Converted to BIDS EEG (`DatasetType`: `raw`) using MNE-BIDS without altering the underlying signal values. Sidecar sampling frequency: 250.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The protocol was approved with the file reference GZEK-2017-18 by the local ethics committee of the department of psychology of the Julius-Maximilians-University of W&uuml;rzburg (Ethikkommission des Institutes f&uuml;r Psychologie der Humanwissenschaftlichen Fakult&auml;t der Julius-Maximilians-Universit&auml;t W&uuml;rzburg). All subjects gave written informed consent in accordance with the Declaration of Helsinki before they participated in the experiment. (upstream_repo_description).
+
+## At a glance
+
+- 34 participant(s); 34 EEG recording(s); task(s): vp02, vp03, vp04, vp05, vp06, vp07, vp08, vp09, vp10, vp11, vp12, vp13, vp14, vp15, vp16, vp17, vp18, vp19, vp20, vp21, vp22, vp23, vp25, vp26, vp27, vp28, vp29, vp30, vp31, vp32, vp33, vp34, vp35, vp37; device (sidecar): Brain Products; sampling 250.0 Hz (conversion is signal-identical; details in Conversion above).
