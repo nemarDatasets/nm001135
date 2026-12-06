@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Virtual T-maze paradigm including resting EEG: Example dataset",
-  "description": "Example EEG dataset recorded in a virtual T-maze paradigm during a student research project, comprising 34 participants with 64-channel BrainVision EEG plus a heart channel. Each continuous recording contains 8 minutes of resting EEG (eyes closed and eyes open), training sessions, the virtual T-maze task with cue and feedback markers, and in some cases post-task rating sessions. It serves as the example data for the EPOS EEG processing pipeline, which targets event-related frequency responses in long trials (13-20 s) containing joystick movement artifacts.",
-  "methods_description": "EEG was recorded with a BrainVision BrainAmp amplifier and BrainVision Recorder using 64 EEG channels, one DC-coupled auxiliary channel and one heart (ECG) channel, sampled at 250 Hz and stored as 16-bit integers in BrainVision format. Each participant has one continuous recording containing resting EEG, training, the virtual T-maze task, and partly rating sessions, with stimulus markers for cues and feedback.",
+  "description": "This dataset provides example EEG recordings from 34 participants performing a virtual T-maze paradigm, including 8 minutes of resting EEG, training sessions, the maze task and partly post-task rating sessions. Data were recorded with a 64-channel BrainVision BrainAmp system plus auxiliary and ECG channels at 250 Hz. It served as the example dataset for the EPOS EEG processing pipeline, designed for event-related frequency analyses in long trials (13-20 s) containing joystick movement artifacts.",
+  "methods_description": "EEG was recorded with a BrainVision BrainAmp amplifier (64 EEG channels plus an auxiliary 'sc' channel and a Heart ECG channel) using BrainVision Recorder at 250 Hz. Each participant has one continuous recording containing resting EEG (eyes closed and eyes open blocks), training sessions, the virtual T-maze task with cue and feedback markers, and partly rating sessions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,19 +32,18 @@
       "term": "virtual T-maze"
     },
     {
-      "term": "resting state EEG"
-    },
-    {
-      "term": "frontal asymmetry"
+      "term": "resting-state EEG"
     },
     {
       "term": "approach-withdrawal motivation"
     },
     {
-      "term": "joystick movement artifacts"
+      "term": "EPOS pipeline"
     },
     {
-      "term": "EPOS pipeline"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -85,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "afc21006d5483b034ce15adc5ba8d4b606be25d667d35f1e1952cebacea40979"
+  "source_hash": "a2c97ac16a8a1c8f09a2f57f2dd2701e8e07fcd65a2e30660d450191df9a5de3"
 }
