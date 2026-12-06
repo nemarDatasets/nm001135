@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Virtual T-maze paradigm including resting EEG: Example dataset",
-  "description": "This dataset provides example EEG recordings from 34 participants performing a virtual T-maze paradigm, including 8 minutes of resting EEG, training sessions, the maze task and partly post-task rating sessions. Data were recorded with a 64-channel BrainVision BrainAmp system plus auxiliary and ECG channels at 250 Hz. It served as the example dataset for the EPOS EEG processing pipeline, designed for event-related frequency analyses in long trials (13-20 s) containing joystick movement artifacts.",
-  "methods_description": "EEG was recorded with a BrainVision BrainAmp amplifier (64 EEG channels plus an auxiliary 'sc' channel and a Heart ECG channel) using BrainVision Recorder at 250 Hz. Each participant has one continuous recording containing resting EEG (eyes closed and eyes open blocks), training sessions, the virtual T-maze task with cue and feedback markers, and partly rating sessions.",
+  "description": "Raw 64-channel EEG recordings from 34 participants performing a virtual T-maze paradigm, including 8 minutes of resting EEG (eyes open and closed), training sessions, the task itself, and in part post-task rating sessions. The recordings were collected during a student research project and serve as the example dataset for the EPOS EEG processing pipeline, which was developed for event-related frequency responses in long trials (13-20 s) containing joystick movement artifacts. The data are provided in BIDS format with BrainVision files and event markers for resting, cue and feedback events.",
+  "methods_description": "EEG was recorded with a BrainVision BrainAmp amplifier and BrainVision Recorder using 64 EEG channels plus a heart (ECG) channel and an additional DC-coupled channel, sampled at 250 Hz. Each participant has one continuous recording containing resting EEG, training, the virtual T-maze task and partly rating sessions, with stimulus markers for cues and feedback.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,15 +35,13 @@
       "term": "resting-state EEG"
     },
     {
+      "term": "frontal asymmetry"
+    },
+    {
       "term": "approach-withdrawal motivation"
     },
     {
       "term": "EPOS pipeline"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -66,6 +64,26 @@
       "identifier": "10.3389/fnins.2021.660449",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.1016/j.biopsycho.2020.107993",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1016/j.ijpsycho.2020.08.010",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1111/psyp.12908",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.23668/psycharchives.4199",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -84,5 +102,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a2c97ac16a8a1c8f09a2f57f2dd2701e8e07fcd65a2e30660d450191df9a5de3"
+  "source_hash": "3c1ed323678ea5d1c2f76f5299aad0b57b84f5f800351077cf1e2b69abe9382e"
 }
