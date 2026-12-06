@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Virtual T-maze paradigm including resting EEG: Example dataset",
+  "description": "Raw 66-channel EEG recordings of 34 participants (42.3 hours) with a virtual T-maze task and resting EEG, recorded with a Brain Products BrainAmp at 250 Hz. The files are the original BrainVision recordings of the Zenodo record by Rodrigues and Hewig, renamed to BIDS, with events from the recorded stimulus markers.",
+  "methods_description": "EEG was recorded with BrainVision Recorder and a BrainAmp amplifier, 64 EEG channels plus an sc channel and a Heart (ECG) channel, at 250 Hz. The record states that each file holds 8 minutes of resting EEG, training sessions, the virtual T-maze task and partly the rating sessions. No signal values were changed in this BIDS version.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Rodrigues, Johannes": {
       "orcid": "0000-0001-8471-0816",
@@ -36,16 +41,13 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Virtual T-maze paradigm including resting EEG: Example dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
   "modalities": [
     "eeg"
   ],
   "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "9.36 GB (70 files)"
+    "5.02 GB (244 files)"
   ],
   "formats": [
     ".eeg",
@@ -55,8 +57,6 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "Raw 66-channel EEG recordings of 34 participants (42.3 hours) with a virtual T-maze task and resting EEG, recorded with a Brain Products BrainAmp at 250 Hz. The files are the original BrainVision recordings of the Zenodo record by Rodrigues and Hewig, renamed to BIDS, with events from the recorded stimulus markers.",
-  "methods_description": "EEG was recorded with BrainVision Recorder and a BrainAmp amplifier, 64 EEG channels plus an sc channel and a Heart (ECG) channel, at 250 Hz. The record states that each file holds 8 minutes of resting EEG, training sessions, the virtual T-maze task and partly the rating sessions. No signal values were changed in this BIDS version.",
   "keywords": [
     {
       "term": "EEG"
@@ -73,5 +73,5 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
-  "source_hash": "7055667bb31ab9218d946ee533738aab8128e63fddb35ec8bf3ccfcca4c821c4"
+  "source_hash": "d3252a194ef846c3b673d29f14aa2bcd7ff8db0edcb7f52faf88f6f44e29da20"
 }
