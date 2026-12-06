@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Virtual T-maze paradigm including resting EEG: Example dataset",
-  "description": "Raw 66-channel EEG recordings of 34 participants (42.3 hours) with a virtual T-maze task and resting EEG, recorded with a Brain Products BrainAmp at 250 Hz. The files are the original BrainVision recordings of the Zenodo record by Rodrigues and Hewig, renamed to BIDS, with events from the recorded stimulus markers.",
-  "methods_description": "EEG was recorded with BrainVision Recorder and a BrainAmp amplifier, 64 EEG channels plus an sc channel and a Heart (ECG) channel, at 250 Hz. The record states that each file holds 8 minutes of resting EEG, training sessions, the virtual T-maze task and partly the rating sessions. No signal values were changed in this BIDS version.",
+  "description": "Example EEG dataset recorded in a virtual T-maze paradigm during a student research project, comprising 34 participants with 64-channel BrainVision EEG plus a heart channel. Each continuous recording contains 8 minutes of resting EEG (eyes closed and eyes open), training sessions, the virtual T-maze task with cue and feedback markers, and in some cases post-task rating sessions. It serves as the example data for the EPOS EEG processing pipeline, which targets event-related frequency responses in long trials (13-20 s) containing joystick movement artifacts.",
+  "methods_description": "EEG was recorded with a BrainVision BrainAmp amplifier and BrainVision Recorder using 64 EEG channels, one DC-coupled auxiliary channel and one heart (ECG) channel, sampled at 250 Hz and stored as 16-bit integers in BrainVision format. Each participant has one continuous recording containing resting EEG, training, the virtual T-maze task, and partly rating sessions, with stimulus markers for cues and feedback.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,6 +24,29 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "virtual T-maze"
+    },
+    {
+      "term": "resting state EEG"
+    },
+    {
+      "term": "frontal asymmetry"
+    },
+    {
+      "term": "approach-withdrawal motivation"
+    },
+    {
+      "term": "joystick movement artifacts"
+    },
+    {
+      "term": "EPOS pipeline"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.4697026",
@@ -39,15 +62,20 @@
       "identifier": "https://nemar.org/dataset/nm001135",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3389/fnins.2021.660449",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "5.02 GB (244 files)"
+    "14.03 GB (138 files)"
   ],
   "formats": [
     ".eeg",
@@ -57,21 +85,5 @@
     ".vmrk",
     ".yml"
   ],
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "virtual T-maze"
-    },
-    {
-      "term": "resting EEG"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "d3252a194ef846c3b673d29f14aa2bcd7ff8db0edcb7f52faf88f6f44e29da20"
+  "source_hash": "afc21006d5483b034ce15adc5ba8d4b606be25d667d35f1e1952cebacea40979"
 }
