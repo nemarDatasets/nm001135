@@ -1,0 +1,168 @@
+onset	duration	trial_type	value	marker_group	sample
+129.592	0	open eyes resting EEG	254	Resting	32398
+189.592	0	closed eyes resting EEG	253	Resting	47398
+249.640	0	closed eyes resting EEG	253	Resting	62410
+309.588	0	open eyes resting EEG	254	Resting	77397
+369.584	0	closed eyes resting EEG	253	Resting	92396
+429.584	0	open eyes resting EEG	254	Resting	107396
+489.580	0	open eyes resting EEG	254	Resting	122395
+549.580	0	closed eyes resting EEG	253	Resting	137395
+732.704	0	not escaped from monster (left)	42	Feedback	183176
+755.756	0	not escaped from monster (left)	42	Feedback	188939
+778.952	0	not escaped from monster (left)	42	Feedback	194738
+809.212	0	not escaped from monster (left)	42	Feedback	202303
+944.552	0	sheep reached (left)	41	Feedback	236138
+967.944	0	sheep reached (left)	41	Feedback	241986
+991.644	0	sheep reached (left)	41	Feedback	247911
+1021.704	0	two sheeps (one from each side)	35	Cue marker	255426
+1030.504	0	sheep reached (right)	40	Feedback	257626
+1045.004	0	monster fleeable (from left)	8	Cue marker	261251
+1068.644	0	two sheeps (one from each side)	35	Cue marker	267161
+1078.000	0	sheep reached (right)	40	Feedback	269500
+1092.252	0	ambiguous cue: monster (from left)	66	Cue marker	273063
+1097.156	0	not escaped from monster (left)	42	Feedback	274289
+1116.348	0	monster fleeable (from left)	8	Cue marker	279087
+1140.392	0	sheep reachable (from left)	4	Cue marker	285098
+1149.196	0	sheep reached (left)	41	Feedback	287299
+1164.296	0	two sheeps (one from each side)	35	Cue marker	291074
+1173.552	0	sheep reached (right)	40	Feedback	293388
+1187.956	0	sheep reachable (from right)	12	Cue marker	296989
+1197.144	0	sheep reached (right)	40	Feedback	299286
+1212.444	0	two sheeps (one from each side)	35	Cue marker	303111
+1221.852	0	sheep reached (right)	40	Feedback	305463
+1236.500	0	sheep reachable (from right)	12	Cue marker	309125
+1245.892	0	sheep reached (right)	40	Feedback	311473
+1260.692	0	monster and sheep (sheep left)	28	Cue marker	315173
+1272.844	0	not escaped from monster (right)	44	Feedback	318211
+1284.240	0	sheep reachable (from left)	4	Cue marker	321060
+1293.200	0	sheep reached (left)	41	Feedback	323300
+1308.040	0	monster and sheep (sheep right)	27	Cue marker	327010
+1332.296	0	monster fleeable (from right)	16	Cue marker	333074
+1356.844	0	monster and sheep (sheep right)	27	Cue marker	339211
+1381.200	0	ambiguous cue: sheep (from right)	69	Cue marker	345300
+1390.648	0	sheep reached (right)	40	Feedback	347662
+1405.244	0	monster fleeable (from right)	16	Cue marker	351311
+1429.608	0	ambiguous cue: sheep (from left)	68	Cue marker	357402
+1438.796	0	sheep reached (left)	41	Feedback	359699
+1454.288	0	monster and sheep (sheep left)	28	Cue marker	363572
+1478.696	0	ambiguous cue: monster (from right)	67	Cue marker	369674
+1503.500	0	monster and sheep (sheep left)	28	Cue marker	375875
+1527.948	0	sheep reachable (from left)	4	Cue marker	381987
+1536.648	0	sheep reached (left)	41	Feedback	384162
+1552.048	0	two sheeps (one from each side)	35	Cue marker	388012
+1560.748	0	sheep reached (left)	41	Feedback	390187
+1575.788	0	monster fleeable (from left)	8	Cue marker	393947
+1600.044	0	two sheeps (one from each side)	35	Cue marker	400011
+1608.596	0	sheep reached (left)	41	Feedback	402149
+1623.844	0	ambiguous cue: sheep (from right)	69	Cue marker	405961
+1632.792	0	sheep reached (right)	40	Feedback	408198
+1647.944	0	monster fleeable (from left)	8	Cue marker	411986
+1672.052	0	sheep reachable (from left)	4	Cue marker	418013
+1680.640	0	sheep reached (left)	41	Feedback	420160
+1696.148	0	monster and sheep (sheep right)	27	Cue marker	424037
+1720.540	0	sheep reachable (from right)	12	Cue marker	430135
+1729.552	0	sheep reached (right)	40	Feedback	432388
+1745.004	0	monster and sheep (sheep right)	27	Cue marker	436251
+1768.996	0	sheep unreachable (from right)	11	Cue marker	442249
+1792.800	0	monster and sheep (sheep left)	28	Cue marker	448200
+1817.240	0	ambiguous cue: sheep (from left)	68	Cue marker	454310
+1840.940	0	two sheeps (one from each side)	35	Cue marker	460235
+1849.448	0	sheep reached (left)	41	Feedback	462362
+1864.740	0	monster fleeable (from right)	16	Cue marker	466185
+1888.848	0	two sheeps (one from each side)	35	Cue marker	472212
+1897.488	0	sheep reached (left)	41	Feedback	474372
+1912.544	0	ambiguous cue: monster (from right)	67	Cue marker	478136
+1936.544	0	monster fleeable (from right)	16	Cue marker	484136
+1960.284	0	ambiguous cue: monster (from left)	66	Cue marker	490071
+1984.140	0	monster and sheep (sheep right)	27	Cue marker	496035
+2008.292	0	ambiguous cue: sheep (from right)	69	Cue marker	502073
+2032.032	0	monster and sheep (sheep left)	28	Cue marker	508008
+2055.880	0	sheep reachable (from right)	12	Cue marker	513970
+2064.728	0	sheep reached (right)	40	Feedback	516182
+2079.636	0	two sheeps (one from each side)	35	Cue marker	519909
+2088.080	0	sheep reached (left)	41	Feedback	522020
+2103.588	0	ambiguous cue: sheep (from left)	68	Cue marker	525897
+2127.784	0	monster fleeable (from left)	8	Cue marker	531946
+2151.684	0	sheep reachable (from right)	12	Cue marker	537921
+2160.432	0	sheep reached (right)	40	Feedback	540108
+2175.384	0	two sheeps (one from each side)	35	Cue marker	543846
+2184.132	0	sheep reached (right)	40	Feedback	546033
+2199.080	0	monster fleeable (from right)	16	Cue marker	549770
+2223.140	0	monster and sheep (sheep right)	27	Cue marker	555785
+2246.928	0	ambiguous cue: monster (from left)	66	Cue marker	561732
+2270.580	0	two sheeps (one from each side)	35	Cue marker	567645
+2279.184	0	sheep reached (left)	41	Feedback	569796
+2294.484	0	ambiguous cue: monster (from right)	67	Cue marker	573621
+2318.336	0	two sheeps (one from each side)	35	Cue marker	579584
+2326.832	0	sheep reached (left)	41	Feedback	581708
+2342.132	0	sheep reachable (from left)	4	Cue marker	585533
+2350.640	0	sheep reached (left)	41	Feedback	587660
+2365.792	0	monster and sheep (sheep left)	28	Cue marker	591448
+2389.740	0	monster fleeable (from left)	8	Cue marker	597435
+2413.740	0	monster fleeable (from right)	16	Cue marker	603435
+2437.480	0	sheep reachable (from left)	4	Cue marker	609370
+2446.436	0	sheep reached (left)	41	Feedback	611609
+2461.180	0	monster and sheep (sheep left)	28	Cue marker	615295
+2485.028	0	ambiguous cue: sheep (from right)	69	Cue marker	621257
+2494.384	0	sheep reached (right)	40	Feedback	623596
+2508.792	0	two sheeps (one from each side)	35	Cue marker	627198
+2517.492	0	sheep reached (left)	41	Feedback	629373
+2532.600	0	ambiguous cue: monster (from right)	67	Cue marker	633150
+2556.300	0	monster unfleeable (from left)	7	Cue marker	639075
+2579.948	0	ambiguous cue: sheep (from left)	68	Cue marker	644987
+2588.496	0	sheep reached (left)	41	Feedback	647124
+2603.596	0	two sheeps (one from each side)	35	Cue marker	650899
+2612.144	0	sheep reached (left)	41	Feedback	653036
+2627.352	0	monster fleeable (from left)	8	Cue marker	656838
+2651.096	0	monster and sheep (sheep left)	28	Cue marker	662774
+2674.752	0	sheep reachable (from right)	12	Cue marker	668688
+2683.644	0	sheep reached (right)	40	Feedback	670911
+2698.400	0	monster fleeable (from right)	16	Cue marker	674600
+2722.200	0	ambiguous cue: monster (from left)	66	Cue marker	680550
+2746.048	0	monster and sheep (sheep right)	27	Cue marker	686512
+2769.788	0	sheep reachable (from right)	12	Cue marker	692447
+2778.596	0	sheep reached (right)	40	Feedback	694649
+2793.448	0	monster and sheep (sheep right)	27	Cue marker	698362
+2817.204	0	sheep unreachable (from left)	3	Cue marker	704301
+2841.044	0	two sheeps (one from each side)	35	Cue marker	710261
+2849.592	0	sheep reached (left)	41	Feedback	712398
+2864.892	0	monster fleeable (from right)	16	Cue marker	716223
+2888.592	0	two sheeps (one from each side)	35	Cue marker	722148
+2897.332	0	sheep reached (right)	40	Feedback	724333
+2912.352	0	sheep reachable (from left)	4	Cue marker	728088
+2920.940	0	sheep reached (left)	41	Feedback	730235
+2936.140	0	monster and sheep (sheep right)	27	Cue marker	734035
+2959.940	0	ambiguous cue: sheep (from left)	68	Cue marker	739985
+2983.696	0	two sheeps (one from each side)	35	Cue marker	745924
+2992.244	0	sheep reached (left)	41	Feedback	748061
+3007.456	0	sheep reachable (from right)	12	Cue marker	751864
+3016.236	0	sheep reached (right)	40	Feedback	754059
+3031.044	0	two sheeps (one from each side)	35	Cue marker	757761
+3039.484	0	sheep reached (left)	41	Feedback	759871
+3054.596	0	sheep reachable (from left)	4	Cue marker	763649
+3063.092	0	sheep reached (left)	41	Feedback	765773
+3078.192	0	monster fleeable (from left)	8	Cue marker	769548
+3101.852	0	ambiguous cue: monster (from right)	67	Cue marker	775463
+3113.896	0	not escaped from monster (right)	44	Feedback	778474
+3125.400	0	monster unfleeable (from right)	15	Cue marker	781350
+3132.292	0	not escaped from monster (right)	44	Feedback	783073
+3149.092	0	ambiguous cue: sheep (from right)	69	Cue marker	787273
+3157.788	0	sheep reached (right)	40	Feedback	789447
+3172.840	0	monster and sheep (sheep left)	28	Cue marker	793210
+3196.640	0	sheep reachable (from left)	4	Cue marker	799160
+3205.248	0	sheep reached (left)	41	Feedback	801312
+3220.288	0	two sheeps (one from each side)	35	Cue marker	805072
+3228.688	0	sheep reached (left)	41	Feedback	807172
+3243.988	0	monster fleeable (from left)	8	Cue marker	810997
+3267.704	0	monster and sheep (sheep left)	28	Cue marker	816926
+3291.636	0	monster fleeable (from right)	16	Cue marker	822909
+3315.244	0	monster and sheep (sheep right)	27	Cue marker	828811
+3340.548	0	ambiguous cue: monster (from left)	66	Cue marker	835137
+3364.440	0	two sheeps (one from each side)	35	Cue marker	841110
+3373.044	0	sheep reached (left)	41	Feedback	843261
+3388.088	0	sheep reachable (from right)	12	Cue marker	847022
+3397.496	0	sheep reached (right)	40	Feedback	849374
+3661.100	0	sheep reached (left)	41	Feedback	915275
+3911.652	0	sheep reached (left)	41	Feedback	977913
+4041.500	0	not escaped from monster (left)	42	Feedback	1010375
+4158.032	0	sheep reached (left)	41	Feedback	1039508

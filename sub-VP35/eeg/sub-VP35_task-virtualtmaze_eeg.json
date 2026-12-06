@@ -1,0 +1,38 @@
+{
+  "TaskName": "Virtual T-maze",
+  "TaskDescription": "Virtual T-maze paradigm including resting EEG, recorded as one continuous file per participant. Per the Zenodo record the file comprises 8 minutes of resting EEG, training sessions before the virtual T-maze task, the virtual T-maze task and partly also the rating sessions after the virtual T-maze. Resting markers distinguish closed-eyes and open-eyes resting EEG; the task markers are cue markers (sheep, monster, both, ambiguous cues, from left or right) and feedback markers (reached or escaped, not reached or not escaped). The record describes the data as having trials of 13 up to 20 seconds duration, including joystick movement artifacts.",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "BrainAmp",
+  "SamplingFrequency": 250,
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": {
+    "Recorder software filters (as listed in the BrainVision header)": {
+      "Status": "Disabled"
+    }
+  },
+  "HardwareFilters": {
+    "Amplifier high-pass, EEG and Heart channels (as listed in the BrainVision header)": {
+      "Time constant (s)": 10
+    },
+    "Amplifier low-pass, all channels (as listed in the BrainVision header)": {
+      "Cutoff (Hz)": 1000
+    },
+    "Amplifier high-pass, sc channel (as listed in the BrainVision header)": {
+      "Coupling": "DC"
+    },
+    "Amplifier notch filter (as listed in the BrainVision header)": {
+      "Status": "Off"
+    }
+  },
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "RecordingDuration": 4255.68,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 1,
+  "TriggerChannelCount": 0
+}

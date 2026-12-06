@@ -1,0 +1,50 @@
+{
+  "onset": {
+    "Description": "Onset of the marker in seconds from the first data sample ((marker position in data points - 1) / 250 Hz).",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event. The markers are single-data-point markers (size 1 in the .vmrk file), so the duration is 0.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Name of the marker exactly as given in Information_about_markers.txt of the Zenodo record."
+  },
+  "value": {
+    "Description": "Stimulus marker code as recorded in the BrainVision marker file (marker 'S  3' is code 3, 'S253' is code 253).",
+    "Levels": {
+      "3": "sheep unreachable (from left)",
+      "4": "sheep reachable (from left)",
+      "7": "monster unfleeable (from left)",
+      "8": "monster fleeable (from left)",
+      "11": "sheep unreachable (from right)",
+      "12": "sheep reachable (from right)",
+      "15": "monster unfleeable (from right)",
+      "16": "monster fleeable (from right)",
+      "27": "monster and sheep (sheep right)",
+      "28": "monster and sheep (sheep left)",
+      "35": "two sheeps (one from each side)",
+      "40": "sheep reached (right)",
+      "41": "sheep reached (left)",
+      "42": "not escaped from monster (left)",
+      "44": "not escaped from monster (right)",
+      "66": "ambiguous cue: monster (from left)",
+      "67": "ambiguous cue: monster (from right)",
+      "68": "ambiguous cue: sheep (from left)",
+      "69": "ambiguous cue: sheep (from right)",
+      "253": "closed eyes resting EEG",
+      "254": "open eyes resting EEG"
+    }
+  },
+  "marker_group": {
+    "Description": "Heading under which the record's Information_about_markers.txt lists the code: Resting, Cue marker or Feedback.",
+    "Levels": {
+      "Resting": "resting EEG markers",
+      "Cue marker": "cue markers of the virtual T-maze task",
+      "Feedback": "feedback markers of the virtual T-maze task"
+    }
+  },
+  "sample": {
+    "Description": "Marker position in data points, counted from 0 (BrainVision position minus 1)."
+  }
+}

@@ -49,16 +49,14 @@
   ],
   "formats": [
     ".eeg",
-    ".html",
     ".json",
-    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "description": "An example EEG dataset from a virtual T-maze paradigm that includes resting-state recordings. It contains 34 participants recorded with a Brain Products system at 250 Hz. The data are a signal-identical BIDS conversion of the original Zenodo release by Rodrigues and Hewig.",
-  "methods_description": "EEG was recorded with a Brain Products system at a sampling frequency of 250 Hz during a virtual T-maze task and resting state. The original release was converted to BIDS with MNE-BIDS without altering signal values.",
+  "description": "Raw 66-channel EEG recordings of 34 participants (42.3 hours) with a virtual T-maze task and resting EEG, recorded with a Brain Products BrainAmp at 250 Hz. The files are the original BrainVision recordings of the Zenodo record by Rodrigues and Hewig, renamed to BIDS, with events from the recorded stimulus markers.",
+  "methods_description": "EEG was recorded with BrainVision Recorder and a BrainAmp amplifier, 64 EEG channels plus an sc channel and a Heart (ECG) channel, at 250 Hz. The record states that each file holds 8 minutes of resting EEG, training sessions, the virtual T-maze task and partly the rating sessions. No signal values were changed in this BIDS version.",
   "keywords": [
     {
       "term": "EEG"
@@ -67,10 +65,7 @@
       "term": "virtual T-maze"
     },
     {
-      "term": "resting-state EEG"
-    },
-    {
-      "term": "decision making"
+      "term": "resting EEG"
     },
     {
       "term": "Electroencephalography",

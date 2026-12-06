@@ -2,33 +2,56 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Virtual T-maze paradigm including resting EEG: Example dataset. This deposit contains 34 participant(s); 34 EEG recording(s); task(s): vp02, vp03, vp04, vp05, vp06, vp07, vp08, vp09, vp10, vp11, vp12, vp13, vp14, vp15, vp16, vp17, vp18, vp19, vp20, vp21, vp22, vp23, vp25, vp26, vp27, vp28, vp29, vp30, vp31, vp32, vp33, vp34, vp35, vp37. Source record: https://zenodo.org/record/4697025.
-BIDS-formatted EEG dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+This is a BIDS version of the Zenodo record "Virtual T-maze paradigm including resting EEG: Example dataset" by Johannes Rodrigues and Johannes Hewig (Julius-Maximilians University of Würzburg), published on 2021-04-16 at https://zenodo.org/records/4697026 with the DOI 10.5281/zenodo.4697026. Zenodo lists that record as the only version of the deposit, and the record carries no version number of its own. The title, the two authors and the licence (CC-BY-4.0, Creative Commons Attribution 4.0 International) are those of the record.
 
+The record describes itself as follows (its own text, shortened only by leaving out its list of related publications, which is given further down).
 
-## Citation and contact
+> These electroencephalography (EEG) data files were collected in a virtual T-maze paradigm. Here we provide an example dataset that was recorded during a student research project and that was used as example files for the EPOS pipeline (https://osf.io/cw5qv/). The EEG data was collected using brainvision recorder (BrainVision Analyzer, Version 2.2.0, Brain Products GmbH, Gilching, Germany) and Brainvision BrainAmp with 64 Channels. It comprises 8 minutes of resting EEG, training sessions before the virtual T-maze task, the virtual T-maze task and partly also the rating sessions after the virtual T-maze. This sample dataset was chosen for demonstration EPOS as this chain has be developped to investigate event related frequency responses in datasets with trials from 13 seconds up to 20 seconds duration, including joystick movement artifacts.
 
-Rodrigues, Johannes, Hewig, Johannes. "Virtual T-maze paradigm including resting EEG: Example dataset". https://zenodo.org/record/4697025. This deposit is a signal-identical BIDS conversion of that release.
+(The wording "has be developped" is the record's own.) The paper that uses this record as its example dataset is Rodrigues, J., Weiß, M., Hewig, J., & Allen, J. J. B. (2021), "EPOS: EEG Processing Open-Source Scripts", Frontiers in Neuroscience 15, 660449, https://doi.org/10.3389/fnins.2021.660449. Its Data Availability Statement points to https://zenodo.org/record/4697026, and its Table 2 lists the same 34 participant identifiers (VP_02 to VP_37 except VP_24 and VP_36) as the files of the record.
 
-## Source & Attribution
+The signals are raw EEG as recorded: neither the record nor the BrainVision headers mention resampling, re-referencing, artefact removal, ICA or epoching, so `DatasetType` is `raw`. The only filtering the headers list is by the amplifier and the recording software, and it is described under "Recordings and headers" below.
 
-- **Source URL:** https://zenodo.org/record/4697025
-- **Source DOI:** 10.5281/zenodo.4697026
-- **License:** CC-BY-4.0
+## Participants and recordings
 
-## Ethics Approval
+There are 34 participants (`sub-VP02` to `sub-VP37`) and 34 recordings, one continuous recording per participant, 42.28 hours in total (the shortest recording lasts 37.1 minutes and the longest 89.4 minutes). The record does not state a participant count in its text. The number 34 is the number of file triples (.eeg, .vhdr, .vmrk) in the record, and it equals the number of identifiers in Table 2 of the EPOS paper. The record does not say why the numbers VP_01, VP_24 and VP_36 are missing. The participant label is the record's own file-name stem without its underscore (record file VP_02 is `sub-VP02`). The record gives no age, sex or handedness, so `participants.tsv` has only the participant identifier.
 
-> The protocol was approved with the file reference GZEK-2017-18 by the local ethics committee of the department of psychology of the Julius-Maximilians-University of W&uuml;rzburg (Ethikkommission des Institutes f&uuml;r Psychologie der Humanwissenschaftlichen Fakult&auml;t der Julius-Maximilians-Universit&auml;t W&uuml;rzburg). All subjects gave written informed consent in accordance with the Declaration of Helsinki before they participated in the experiment. (upstream_repo_description)
+Hours were computed from the size of each .eeg file (bytes divided by 66 channels, 2 bytes per sample and 250 samples per second) and agree with the durations that the BrainVision reader of MNE-Python reports for the headers.
 
-## Conversion
+## Task label
 
-Converted to BIDS EEG (`DatasetType`: `raw`) using MNE-BIDS without altering the underlying signal values. Sidecar sampling frequency: 250.0 Hz.
+There is one task label, `virtualtmaze` (`TaskName` "Virtual T-maze"). Each recording is a single continuous file that, according to the record, holds 8 minutes of resting EEG, training sessions before the virtual T-maze task, the virtual T-maze task and partly the rating sessions after it. The record does not split these parts into separate files and its marker documentation does not name the training or rating sessions, so they could not be separated into task or run labels. In every recording the resting EEG markers appear four times with eyes closed (code 253) and four times with eyes open (code 254). There are no session or run labels.
 
-## Licence and ethics status (2026-12-05)
+## Events
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The protocol was approved with the file reference GZEK-2017-18 by the local ethics committee of the department of psychology of the Julius-Maximilians-University of W&uuml;rzburg (Ethikkommission des Institutes f&uuml;r Psychologie der Humanwissenschaftlichen Fakult&auml;t der Julius-Maximilians-Universit&auml;t W&uuml;rzburg). All subjects gave written informed consent in accordance with the Declaration of Helsinki before they participated in the experiment. (upstream_repo_description).
+`events.tsv` lists every stimulus marker of the original marker file: 6496 markers in total, of which 272 are resting markers (codes 253 and 254), 3325 are cue markers and 2899 are feedback markers of the task. The first line of each original marker file is a New Segment marker with the recording start, which is not an event and is not listed. The column `value` holds the marker code as recorded (the marker "S 41" is code 41), `trial_type` holds the name that the record's file Information_about_markers.txt gives for that code, `marker_group` holds the heading under which that file lists the code (Resting, Cue marker or Feedback), and `sample` is the position in data points counted from 0. Markers have size 1 data point, so every duration is 0. Every code present in the data is documented in that file; the codes S45, S47, S50 and S51 are documented there but do not occur in any recording. `task-virtualtmaze_events.json` describes the columns and lists each code with the record's wording. Information_about_markers.txt itself is not deposited, because it is a documentation file and not a recording.
 
-## At a glance
+## Recordings and headers
 
-- 34 participant(s); 34 EEG recording(s); task(s): vp02, vp03, vp04, vp05, vp06, vp07, vp08, vp09, vp10, vp11, vp12, vp13, vp14, vp15, vp16, vp17, vp18, vp19, vp20, vp21, vp22, vp23, vp25, vp26, vp27, vp28, vp29, vp30, vp31, vp32, vp33, vp34, vp35, vp37; device (sidecar): Brain Products; sampling 250.0 Hz (conversion is signal-identical; details in Conversion above).
+Each recording has 66 channels at 250 Hz (sampling interval 4000 microseconds), stored by the amplifier software as 16-bit integers in the BrainVision multiplexed binary format. The channels are the same in every recording. Sixty-four are EEG electrodes (names from the 10-10 system such as Fp1, Fz, FCz, Iz, PO9 and O10, as listed in channels.tsv), the 65th is called `sc` and the 66th is called `Heart`. The `Heart` channel is typed ECG because the header lists heart electrodes (Heart+ and Heart-) for it. The `sc` channel is typed MISC: its header line gives DC coupling and a resolution of 152.6 microvolts per bit, and the record does not say what it measures. All channels are listed in microvolts in the headers.
+
+The headers list these filter settings. The amplifier setup lists, for the EEG and Heart channels, a high-pass filter with a time constant of 10 seconds and a low-pass cutoff of 1000 Hz, and for `sc` DC coupling and 1000 Hz; the notch filter is Off for all channels. For 27 recordings the recording software's filters are listed as Disabled. For recording VP_06 the software filters section lists a 0.3 second high-pass time constant and a 70 Hz low-pass for channels 1 to 64 and 66, and Off for channel 65. Six recordings (VP_10, VP_16, VP_21, VP_27, VP_28 and VP_32) have an empty comment section, so their filter settings are not stated and are given as n/a in their sidecars. The record and the headers do not name the reference electrode or the ground electrode, and they do not state the mains frequency, so `EEGReference`, `EEGGround` and `PowerLineFrequency` are n/a. The header comment sections also contain the electrode impedance tables with the clock time of each measurement (some impedances are shown as "???"), and they are kept as in the record.
+
+No channel is flat: the smallest per-channel standard deviation in any recording is above 2 microvolts, so no channel is marked bad and all channels have status good.
+
+## What was changed from the record
+
+All 34 recordings of the record were converted and nothing of the recordings was left out. The deposit contains the original .eeg files byte for byte, only renamed to the BIDS pattern `sub-VPxx/eeg/sub-VPxx_task-virtualtmaze_eeg.*`. In each .vhdr file only the DataFile and MarkerFile lines were changed to the new names. In each .vmrk file the DataFile line was changed in the same way, and the New Segment marker, which in the record carries the start of the recording as a date and time down to the microsecond (all in the year 2017), now keeps only the year (the remaining digits are zeros). The marker lines of the stimuli are unchanged. The sidecars (`_eeg.json`, `_channels.tsv`, `_events.tsv`, `_scans.tsv`, `participants.tsv`, `participants.json` and the events description) were written for this deposit from the record, its marker documentation and the headers. No acquisition times are given in `_scans.tsv`.
+
+An earlier private version of this deposit (version 1.0.1) was made by a converter that numbered the participants 01 to 34, used each participant's file name as the task label, wrote the signals as 32-bit floating point numbers, did not type the `sc` and `Heart` channels, and gave marker codes as running numbers. It also named the all-versions page of the Zenodo record as its source. Version 1.0.2 replaces that tree, and the old files are not part of it. A NeuralReport quality-control summary made from that earlier tree was removed and has not been regenerated.
+
+## Ethics
+
+The record states: "The protocol was approved with the file reference GZEK-2017-18 by the local ethics committee of the department of psychology of the Julius-Maximilians-University of Würzburg (Ethikkommission des Institutes für Psychologie der Humanwissenschaftlichen Fakultät der Julius-Maximilians-Universität Würzburg)." The record also states, in the sentence before it: "All subjects gave written informed consent in accordance with the Declaration of Helsinki before they participated in the experiment." The ethics statement quoted in `EthicsApprovals` is taken from the record's own description text on Zenodo.
+
+## Related publications listed by the record
+
+- Rodrigues, J. (2016). Let me change your mind... Frontal brain activity in a virtual T-maze. https://opus.bibliothek.uni-wuerzburg.de/frontdoor/index/index/docId/14328
+- Rodrigues, J., Allen, J. J. B., Müller, M., & Hewig, J. (2021). Methods matter: An examination of factors that moderate predictions of the capability model concerning the relationship of frontal asymmetry to trait measures. Biological Psychology, 158, 107993. https://doi.org/10.1016/j.biopsycho.2020.107993
+- Rodrigues, J., Müller, M., & Hewig, J. (2020). Cardiac defensive reactions and orienting responses correspond to virtual withdrawal behavior choices in a virtual T-maze. International Journal of Psychophysiology, 158, 73-85. https://doi.org/10.1016/j.ijpsycho.2020.08.010
+- Rodrigues, J., Müller, M., Mühlberger, A., & Hewig, J. (2018). Mind the movement: Frontal asymmetry stands for behavioral motivation, bilateral frontal activation for behavior. Psychophysiology, 55(1), e12908. https://doi.org/10.1111/psyp.12908
+- Rodrigues, J., Ziebell, P., Müller, M., & Hewig, J. (2020). Tell me what I told you Mini-Me: Constructing and providing a two layer feedforward networks for behavioral classification of continuous data. https://doi.org/10.23668/psycharchives.4199
+
+## Licence
+
+The licence is CC-BY-4.0, as stated by the Zenodo record and its DataCite metadata. Please cite the record and the EPOS paper as given in `HowToAcknowledge` in dataset_description.json.
