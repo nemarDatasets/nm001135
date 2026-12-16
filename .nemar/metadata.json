@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Virtual T-maze paradigm including resting EEG: Example dataset",
-  "description": "Raw 64-channel EEG recordings from 34 participants performing a virtual T-maze paradigm, including 8 minutes of resting EEG (eyes open and closed), training sessions, the task itself, and in part post-task rating sessions. The recordings were collected during a student research project and serve as the example dataset for the EPOS EEG processing pipeline, which was developed for event-related frequency responses in long trials (13-20 s) containing joystick movement artifacts. The data are provided in BIDS format with BrainVision files and event markers for resting, cue and feedback events.",
-  "methods_description": "EEG was recorded with a BrainVision BrainAmp amplifier and BrainVision Recorder using 64 EEG channels plus a heart (ECG) channel and an additional DC-coupled channel, sampled at 250 Hz. Each participant has one continuous recording containing resting EEG, training, the virtual T-maze task and partly rating sessions, with stimulus markers for cues and feedback.",
+  "description": "Example EEG dataset recorded during a virtual T-maze paradigm, comprising 34 participants with 64-channel BrainVision EEG plus ECG and an auxiliary channel. Each continuous recording contains 8 minutes of resting EEG (eyes open and closed), training sessions, the virtual T-maze task with cue and feedback markers, and in some cases post-task rating sessions. It was originally collected during a student research project and used as the example dataset for the EPOS EEG processing pipeline, designed for event-related frequency responses in long trials with joystick movement artifacts.",
+  "methods_description": "EEG was recorded with a BrainAmp amplifier and BrainVision Recorder using 64 EEG channels, a Heart (ECG) channel and an auxiliary DC-coupled channel, at 250 Hz and 16-bit resolution. Amplifier hardware filters used a 10 s high-pass time constant and a 1000 Hz low-pass. Stimulus markers cover resting periods (eyes closed/open), cue markers and feedback markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -41,7 +41,12 @@
       "term": "approach-withdrawal motivation"
     },
     {
-      "term": "EPOS pipeline"
+      "term": "EEG processing pipeline"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -102,5 +107,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3c1ed323678ea5d1c2f76f5299aad0b57b84f5f800351077cf1e2b69abe9382e"
+  "source_hash": "b52cd97172fec7e85e0ca9b605b1188a01cee0323de09e0df4885c5380dc64f0"
 }
