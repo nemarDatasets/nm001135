@@ -1,3 +1,6 @@
+1.0.4 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.3 2026-12-06
   - Relabelled from the upstream names: sub-01..sub-34 became sub-VP02..sub-VP37 (the file-name stems of the Zenodo record), and the 34 per-participant task labels (vp02..vp37) became the single task label virtualtmaze. 34 participants and 34 recordings, 42.28 hours.
   - Replaced the signal files by the original 16-bit BrainVision files of the record, renamed; only the file-name pointers in the .vhdr and .vmrk files and the recording date in the New Segment marker (kept at year level) were changed.
