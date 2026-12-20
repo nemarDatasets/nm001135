@@ -25,7 +25,8 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/4697026",
-      "DOI": "10.5281/zenodo.4697026"
+      "DOI": "10.5281/zenodo.4697026",
+      "Version": "1.0"
     }
   ],
   "HowToAcknowledge": "Please cite the Zenodo record: Rodrigues, J., & Hewig, J. (2021). Virtual T-maze paradigm including resting EEG: Example dataset. Zenodo. https://doi.org/10.5281/zenodo.4697026. The record is the example dataset of the EPOS pipeline paper: Rodrigues, J., Wei\u00df, M., Hewig, J., & Allen, J. J. B. (2021). EPOS: EEG Processing Open-Source Scripts. Frontiers in Neuroscience, 15, 660449. https://doi.org/10.3389/fnins.2021.660449"
