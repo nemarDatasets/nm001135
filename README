@@ -12,6 +12,12 @@ The record describes itself as follows (its own text, shortened only by leaving 
 
 The signals are raw EEG as recorded: neither the record nor the BrainVision headers mention resampling, re-referencing, artefact removal, ICA or epoching, so `DatasetType` is `raw`. The only filtering the headers list is by the amplifier and the recording software, and it is described under "Recordings and headers" below.
 
+## Source
+
+- Dataset record: https://zenodo.org/records/4697026
+- DOI: https://doi.org/10.5281/zenodo.4697026
+- Version: the record has no version number, so `SourceDatasets` gives its publication date, 2021-04-16.
+
 ## Participants and recordings
 
 There are 34 participants (`sub-VP02` to `sub-VP37`) and 34 recordings, one continuous recording per participant, 42.28 hours in total (the shortest recording lasts 37.1 minutes and the longest 89.4 minutes). The record does not state a participant count in its text. The number 34 is the number of file triples (.eeg, .vhdr, .vmrk) in the record, and it equals the number of identifiers in Table 2 of the EPOS paper. The record does not say why the numbers VP_01, VP_24 and VP_36 are missing. The participant label is the record's own file-name stem without its underscore (record file VP_02 is `sub-VP02`). The record gives no age, sex or handedness, so `participants.tsv` has only the participant identifier.
@@ -54,4 +60,4 @@ The record states: "The protocol was approved with the file reference GZEK-2017-
 
 ## Licence
 
-The licence is CC-BY-4.0, as stated by the Zenodo record and its DataCite metadata. Please cite the record and the EPOS paper as given in `HowToAcknowledge` in dataset_description.json.
+The licence is CC-BY-4.0, as stated by the Zenodo record and its DataCite metadata. The full licence text is in the `LICENSE` file. Please cite the record and the EPOS paper as given in `HowToAcknowledge` in dataset_description.json.

@@ -1,3 +1,8 @@
+1.0.5	2026-12-26
+	- README: added a Source section with the record URL, DOI and version date.
+	- dataset_description.json: the source version is now the record's publication date (2021-04-16); the record has no version number, so the earlier value 1.0 was wrong.
+	- Added the LICENSE file (CC-BY-4.0) and .gitattributes.
+
 1.0.4 2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
 
