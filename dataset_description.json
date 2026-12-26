@@ -9,14 +9,14 @@
   "GeneratedBy": [
     {
       "Name": "Python script that renames the upstream BrainVision files and derives the BIDS sidecars from the record and the file headers",
-      "Description": "No signal values were changed. Recordings were copied byte for byte from the Zenodo record.",
+      "Description": "Converted BrainVision file names and metadata to BIDS. The binary EEG samples are unchanged. Recording timestamps and impedance measurement times are omitted.",
       "Version": "2026-12-06"
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "EthicsApprovals": [
-    "The protocol was approved with the file reference GZEK-2017-18 by the local ethics committee of the department of psychology of the Julius-Maximilians-University of W\u00fcrzburg (Ethikkommission des Institutes f\u00fcr Psychologie der Humanwissenschaftlichen Fakult\u00e4t der Julius-Maximilians-Universit\u00e4t W\u00fcrzburg)."
+    "The protocol was approved with the file reference GZEK-2017-18 by the local ethics committee of the department of psychology of the Julius-Maximilians-University of Würzburg (Ethikkommission des Institutes für Psychologie der Humanwissenschaftlichen Fakultät der Julius-Maximilians-Universität Würzburg)."
   ],
   "ReferencesAndLinks": [
     "https://zenodo.org/records/4697026",
@@ -29,5 +29,5 @@
       "Version": "2021-04-16"
     }
   ],
-  "HowToAcknowledge": "Please cite the Zenodo record: Rodrigues, J., & Hewig, J. (2021). Virtual T-maze paradigm including resting EEG: Example dataset. Zenodo. https://doi.org/10.5281/zenodo.4697026. The record is the example dataset of the EPOS pipeline paper: Rodrigues, J., Wei\u00df, M., Hewig, J., & Allen, J. J. B. (2021). EPOS: EEG Processing Open-Source Scripts. Frontiers in Neuroscience, 15, 660449. https://doi.org/10.3389/fnins.2021.660449"
+  "HowToAcknowledge": "Please cite the Zenodo record: Rodrigues, J., & Hewig, J. (2021). Virtual T-maze paradigm including resting EEG: Example dataset. Zenodo. https://doi.org/10.5281/zenodo.4697026. The record is the example dataset of the EPOS pipeline paper: Rodrigues, J., Weiß, M., Hewig, J., & Allen, J. J. B. (2021). EPOS: EEG Processing Open-Source Scripts. Frontiers in Neuroscience, 15, 660449. https://doi.org/10.3389/fnins.2021.660449"
 }

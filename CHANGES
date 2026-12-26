@@ -1,12 +1,17 @@
-1.0.5	2026-12-26
-	- README: added a Source section with the record URL, DOI and version date.
-	- dataset_description.json: the source version is now the record's publication date (2021-04-16); the record has no version number, so the earlier value 1.0 was wrong.
-	- Added the LICENSE file (CC-BY-4.0) and .gitattributes.
+1.0.6	2026-12-26
+  - Removed recording years from 34 marker files and impedance clock times from 28 headers. Signal files and stimulus positions are unchanged.
+  - Clarified the conversion scope, participant labels and acquisition hardware in README.md and the metadata.
+  - Regenerated the NeuralReport summary and HTML report for the current recordings.
 
-1.0.4 2026-12-15
+1.0.5	2026-12-26
+  - README: added a Source section with the record URL, DOI and version date.
+  - dataset_description.json: the source version is now the record's publication date (2021-04-16); the record has no version number, so the earlier value 1.0 was wrong.
+  - Added the LICENSE file (CC-BY-4.0) and .gitattributes.
+
+1.0.4	2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
 
-1.0.3 2026-12-06
+1.0.3	2026-12-06
   - Relabelled from the upstream names: sub-01..sub-34 became sub-VP02..sub-VP37 (the file-name stems of the Zenodo record), and the 34 per-participant task labels (vp02..vp37) became the single task label virtualtmaze. 34 participants and 34 recordings, 42.28 hours.
   - Replaced the signal files by the original 16-bit BrainVision files of the record, renamed; only the file-name pointers in the .vhdr and .vmrk files and the recording date in the New Segment marker (kept at year level) were changed.
   - Rewrote events.tsv from the stimulus markers of the original marker files with the codes as recorded, and described them in task-virtualtmaze_events.json from the record's Information_about_markers.txt.
@@ -18,10 +23,10 @@
   - Removed the 34 per-recording events.json files that version 1.0.2 had enriched for the previous labels; one task-level task-virtualtmaze_events.json now describes the codes of the rewritten events.tsv files.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-12-06
+1.0.2	2026-12-06
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 711 entries are "not documented upstream") (enrich_events).
 
-1.0.1 2026-12-05
+1.0.1	2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
   - generated factual overview section from dataset metadata.
@@ -30,5 +35,5 @@
   - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-12-05
+1.0.0	2026-12-05
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).

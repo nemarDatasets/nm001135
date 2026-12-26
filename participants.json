@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "Participant identifier built from the file-name stem used by the Zenodo record (record file VP_02 becomes sub-VP02). VP is the record's own prefix. The record gives no age, sex or handedness, so no such columns are present."
+    "Description": "Unique participant label shared by the participant table and the corresponding BIDS folder. VP is the common prefix used by the source study."
   }
 }
