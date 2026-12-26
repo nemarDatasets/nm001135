@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Virtual T-maze paradigm including resting EEG: Example dataset",
-  "description": "Example EEG dataset recorded with a 64-channel BrainVision BrainAmp system during a virtual T-maze paradigm, comprising resting EEG, training sessions, the virtual T-maze task, and in some cases post-task rating sessions. It contains 34 participants with one continuous recording each, and was used as the example dataset for the EPOS EEG processing pipeline. The paradigm yields trials of 13 to 20 seconds including joystick movement artifacts, suited to event-related frequency analyses.",
-  "methods_description": "EEG was recorded with a BrainVision BrainAmp amplifier and BrainVision Recorder using 64 EEG channels plus an sc channel and a Heart (ECG) channel, sampled at 250 Hz. Each participant has one continuous recording with 8 minutes of resting EEG (eyes open and closed), training sessions, and the virtual T-maze task with cue and feedback markers.",
+  "description": "EEG recordings from 34 participants performing a virtual T-maze paradigm, collected as an example dataset for the EPOS (EEG Processing Open-Source Scripts) pipeline. Each continuous 64-channel EEG recording (plus ECG and one additional channel) includes 8 minutes of resting EEG, training sessions, the virtual T-maze task with joystick movement, and in part post-task rating sessions. The BIDS version preserves the original BrainVision signals and provides event markers for resting, cue and feedback stimuli.",
+  "methods_description": "EEG was recorded with a BrainVision BrainAmp amplifier and BrainVision Recorder using 64 EEG channels, an ECG channel (Heart) and an additional DC-coupled channel (sc), sampled at 250 Hz. Each participant has one continuous recording containing resting EEG with eyes closed and eyes open, training sessions, the virtual T-maze task with trials of 13 to 20 seconds, and partly post-task rating sessions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,10 +35,10 @@
       "term": "resting-state EEG"
     },
     {
-      "term": "event-related frequency responses"
+      "term": "frontal asymmetry"
     },
     {
-      "term": "joystick movement"
+      "term": "event-related frequency responses"
     },
     {
       "term": "Electroencephalography",
@@ -104,5 +104,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "67c416526fe61f3e428911338b9e3e9a0e4ef47e84a968f32507a477a11dccf6"
+  "source_hash": "cc30a563bcb23828e82340b230cdb4c634329d9bfbc005a680f116e9d07cd361"
 }
