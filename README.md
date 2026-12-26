@@ -16,6 +16,10 @@ Each of the 34 participants contributed one recording. The recordings span 42.28
 
 Hours were computed from the size of each .eeg file (bytes divided by 66 channels, 2 bytes per sample and 250 samples per second) and agree with the durations that the BrainVision reader of MNE-Python reports for the headers.
 
+## File layout
+
+Each participant directory contains a scan table and an `eeg` folder. The folder holds one signal file, one header and one marker file, plus the recording metadata, channel table and event table. Across the 34 folders there are 68 BrainVision text files (34 headers and 34 marker files) and 34 binary EEG files. The shared event definitions and participant table are at the dataset root.
+
 ## Task label
 
 There is one task label, `virtualtmaze` (`TaskName` "Virtual T-maze"). Each recording is a single continuous file that, according to the record, holds 8 minutes of resting EEG, training sessions before the virtual T-maze task, the virtual T-maze task and partly the rating sessions after it. The record does not split these parts into separate files and its marker documentation does not name the training or rating sessions, so they could not be separated into task or run labels. In every recording the resting EEG markers appear four times with eyes closed (code 253) and four times with eyes open (code 254). There are no session or run labels.
