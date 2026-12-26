@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Virtual T-maze paradigm including resting EEG: Example dataset",
-  "description": "EEG recordings from 34 participants performing a virtual T-maze paradigm, collected as an example dataset for the EPOS (EEG Processing Open-Source Scripts) pipeline. Each continuous 64-channel EEG recording (plus ECG and one additional channel) includes 8 minutes of resting EEG, training sessions, the virtual T-maze task with joystick movement, and in part post-task rating sessions. The BIDS version preserves the original BrainVision signals and provides event markers for resting, cue and feedback stimuli.",
-  "methods_description": "EEG was recorded with a BrainVision BrainAmp amplifier and BrainVision Recorder using 64 EEG channels, an ECG channel (Heart) and an additional DC-coupled channel (sc), sampled at 250 Hz. Each participant has one continuous recording containing resting EEG with eyes closed and eyes open, training sessions, the virtual T-maze task with trials of 13 to 20 seconds, and partly post-task rating sessions.",
+  "description": "Raw EEG recordings from 34 participants performing a virtual T-maze paradigm, each including resting EEG (eyes open and closed), task training, and the virtual T-maze task, with ratings in some recordings. Data were recorded with a 64-channel EEG montage plus ECG and a miscellaneous channel at 250 Hz. The dataset was collected for a student project and serves as the example dataset for the EPOS EEG processing pipeline.",
+  "methods_description": "EEG was recorded with a Brain Products BrainAmp amplifier and BrainVision Recorder at 250 Hz from 64 EEG electrodes (10-10 system), one ECG (Heart) channel and one DC-coupled miscellaneous channel (sc). Each continuous recording contains 8 minutes of resting EEG (four eyes-closed and four eyes-open periods), training sessions, the virtual T-maze task with cue and feedback markers, and in some cases post-task ratings.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,6 +29,11 @@
       "term": "EEG"
     },
     {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
       "term": "virtual T-maze"
     },
     {
@@ -38,12 +43,7 @@
       "term": "frontal asymmetry"
     },
     {
-      "term": "event-related frequency responses"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "approach-withdrawal motivation"
     }
   ],
   "related_identifiers": [
@@ -98,11 +98,13 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "cc30a563bcb23828e82340b230cdb4c634329d9bfbc005a680f116e9d07cd361"
+  "source_hash": "4288994bdc6429a0e89b956bc4173099a01cd56cc022c9655ede994f5672a642"
 }
