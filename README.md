@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001135-blue)](https://doi.org/10.82901/nemar.nm001135)
+
 # Virtual T-maze paradigm including resting EEG: Example dataset
 
 This raw EEG dataset contains all 34 continuous BrainVision recordings from the virtual T-maze example study by Johannes Rodrigues and Johannes Hewig. Each recording includes resting EEG and task training followed by the virtual T-maze. Some also include ratings after the task. The recordings were collected for a student project and used to demonstrate the EPOS processing pipeline.
